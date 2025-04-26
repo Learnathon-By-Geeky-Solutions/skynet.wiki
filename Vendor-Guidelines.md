@@ -1,9 +1,3 @@
-
----
-
-## 3. Vendor Guidelines
-
-```markdown
 # 🛒 Vendor Guidelines
 
 ### How to Become a Vendor
