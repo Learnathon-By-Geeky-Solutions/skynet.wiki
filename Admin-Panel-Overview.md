@@ -4,8 +4,8 @@ Only Admins can access the Admin Dashboard.
 
 ### Features:
 
-- View and manage **All Users** (Ban, Promote to Vendor, Delete).
-- View and manage **All Properties** (Approve, Edit, Delete).
+- View and manage **All Users** (Promote to Vendor, Delete).
+- View and manage **All Properties** (Edit, Delete).
 - View and manage **All Bookings**.
 - Manage **Reviews** (Remove abusive content).
 - Handle **Vendor Requests** (Approve/Deny).
