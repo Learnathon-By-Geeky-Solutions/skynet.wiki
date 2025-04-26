@@ -11,8 +11,8 @@ Follow these steps to run the project locally:
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone <https://github.com/Learnathon-By-Geeky-Solutions/skynet/>
+cd <skynet>
 ```
 
 ## 2. Install Dependencies
@@ -27,7 +27,6 @@ Open two terminals:
      ```bash
      cd backend
      npm install
-
 
 ## 3. Environment variables
 Create a .env file in both frontend and backend directories.
