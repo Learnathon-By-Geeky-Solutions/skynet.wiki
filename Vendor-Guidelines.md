@@ -3,7 +3,7 @@
 ### How to Become a Vendor
 
 1. **Register/Login** as a normal user.
-2. **Request Vendor Access** via the user dashboard.
+2. **Request Vendor Access** via the Contact tab in the Navbar and fill out the form.
 3. Wait for the **admin to approve** your vendor request.
 
 Once approved:
@@ -13,7 +13,7 @@ Once approved:
 ### Vendor Dashboard Features
 
 - View your **Active Listings**.
-- **Add New Properties** with images, availability calendar, pricing, and descriptions.
+- **Add New Properties** with images, availability calendar, pricing, descriptions, and much more.
 - **Edit/Delete** existing listings.
 - View **Analytics**:
   - Total Properties
