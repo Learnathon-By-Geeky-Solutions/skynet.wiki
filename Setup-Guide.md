@@ -49,3 +49,20 @@ Create a .env file in both frontend and backend directories.
      JWT_SECRET=<your-jwt-secret>
      CSRF_SECRET=<your-csrf-secret>
      ```
+## 4. Run The Project
+ - Run frontend
+```bash
+cd frontend
+npm run dev
+```
+
+ - Run backend
+```bash
+cd backend
+npm run dev
+```
+### The app should now be running locally at:
+
+Frontend: http://localhost:5173
+
+Backend API: http://localhost:4000
